@@ -1,0 +1,8 @@
+{
+  "appId": "com.cybercampro.app",
+  "appName": "CYBER CAM PRO",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
